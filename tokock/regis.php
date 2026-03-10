@@ -1,0 +1,20 @@
+<html>
+<head>
+    <title>Daftar Akun TOKOCK</title>
+</head>
+<body>
+    <H1>Daftar Akun TOKOCK</H1>
+    <form action="" method="post">
+        <label>Username</label>
+        <input type="text" name="user">
+        <br>
+        <label>Password</label>
+        <input type="text" name="pass">
+        <br>
+        <label>Email</label>
+        <input type="email" name="email">
+        <br>
+        <input type="submit" name="dor" value="Daftar">
+    </form>
+</body>
+</html>
